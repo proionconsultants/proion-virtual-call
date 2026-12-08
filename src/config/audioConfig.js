@@ -2,8 +2,7 @@ const BASE_URL = import.meta.env.BASE_URL;
 
 /**
  * Audio asset paths for the PROION virtual incoming-call experience.
- * Uses Vite's BASE_URL so all MP3 files resolve correctly under `/proion-virtual-call/`
- * on GitHub Pages as well as locally.
+ * Uses Vite's BASE_URL ('/') so all MP3 files resolve from the website root.
  */
 export const AUDIO_PATHS = {
   hindi: `${BASE_URL}assets/audio/welcome_hindi.mp3`,
